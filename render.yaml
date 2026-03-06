@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ozzytyres-hl-middleware
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: HL_WEBHOOK_URL
+        sync: false  # You'll enter this manually in Render dashboard
